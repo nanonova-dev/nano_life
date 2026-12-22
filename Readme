@@ -1,0 +1,58 @@
+# Conway's Game of Life
+
+A simple implementation of **Conway's Game of Life** built using Python and Pygame.
+
+This project is a small experiment with cellular automata. It creates a grid where each cell can either be alive or dead, and the cells evolve over time according to a set of simple rules.
+
+## How it works
+
+The simulation follows Conway's original rules:
+
+- A living cell with fewer than 2 living neighbours dies (underpopulation).
+- A living cell with 2 or 3 living neighbours survives.
+- A living cell with more than 3 living neighbours dies (overpopulation).
+- A dead cell with exactly 3 living neighbours becomes alive (reproduction).
+
+Each cell checks its eight surrounding neighbours to determine what happens in the next generation.
+
+## Controls
+
+| Key / Action | Function |
+|---|---|
+| Left Mouse Click | Toggle a cell between alive and dead |
+| Space | Start or pause the simulation |
+| C | Clear the grid |
+| G | Generate a random pattern |
+
+## Requirements
+
+- Python 3
+- Pygame
+
+Install Pygame using:
+
+```bash
+pip install pygame
+```
+
+## Running the project
+
+Clone the repository and run:
+
+```bash
+python main.py
+```
+
+## About the project
+
+This started as an experiment to understand cellular automata and how simple rules can create complex patterns.
+
+I'm also using it as a starting point for exploring artificial life and biological simulations. The next goal is to experiment with custom rules and see if a grid-based system can simulate simple organisms, including movement, feeding, growth and reproduction.
+
+This is an ongoing learning project, so the simulation will evolve as I experiment with new ideas.
+
+## Credits
+
+A special thanks to the creator of this tutorial for helping me understand and build my first implementation of Conway's Game of Life.
+
+[Watch the tutorial on YouTube](https://youtu.be/YDKuknw9WGs?si=zfDFSC2CwDRueXGj)
